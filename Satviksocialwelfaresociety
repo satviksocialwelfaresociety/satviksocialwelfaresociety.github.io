@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Satvik Social Welfare Society</title>
+
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f5f5}
+header{background:#f2c200;color:#003366;padding:20px;text-align:center}
+nav{background:#003366;padding:10px;text-align:center}
+nav a{color:white;margin:10px;text-decoration:none;font-weight:bold}
+section{padding:20px;background:white;margin:15px;border-radius:8px}
+footer{background:#003366;color:white;text-align:center;padding:10px}
+h2{color:#003366}
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:12px 18px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>सात्विक सोशल वेलफेयर सोसाइटी</h1>
+<h3>Satvik Social Welfare Society</h3>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#objectives">Objectives</a>
+<a href="#donate">Donate</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<h2>Welcome</h2>
+<p>
+Satvik Social Welfare Society एक गैर-लाभकारी संस्था है जो समाज सेवा, शिक्षा,
+स्वास्थ्य और जागरूकता के लिए कार्य करती है।
+</p>
+</section>
+
+<section id="about">
+<h2>About Us / हमारे बारे में</h2>
+<p>
+सात्विक सोशल वेलफेयर सोसाइटी समाज के जरूरतमंद लोगों की सहायता के लिए समर्पित संस्था है।
+</p>
+<p>
+Satvik Social Welfare Society is a non-profit organization working for social welfare
+and community development.
+</p>
+</section>
+
+<section id="objectives">
+<h2>Our Objectives / हमारे उद्देश्य</h2>
+<ul>
+<li>सामाजिक जागरूकता</li>
+<li>शिक्षा एवं मार्गदर्शन</li>
+<li>स्वास्थ्य एवं स्वच्छता</li>
+<li>महिला एवं युवा सशक्तिकरण</li>
+</ul>
+</section>
+
+<section id="donate">
+<h2>Support / Donate</h2>
+<p>आपका सहयोग समाज में बदलाव ला सकता है।</p>
+<p><b>UPI:</b> बाद में जोड़ा जाएगा</p>
+</section>
+
+<section id="contact">
+<h2>Contact Us / संपर्क करें</h2>
+<p>📞 7376550580</p>
+<p>📧 satviksocialwelfaresociety@gmail.com</p>
+</section>
+
+<footer>
+© 2026 Satvik Social Welfare Society
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/917376550580"
+target="_blank">
+WhatsApp
+</a>
+
+</body>
+</html>
